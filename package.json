@@ -1,8 +1,8 @@
 {
   "name": "@nanobanana/mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "mcpName": "io.github.getjoystick/nanobanana-mcp",
-  "description": "Lean MCP server for Google's Nano Banana (Gemini) image models. Generates and edits images, returns file paths.",
+  "description": "Lean MCP server for Google's Nano Banana (Gemini) image models and Veo video. Generates images and video, returns file paths.",
   "type": "module",
   "publishConfig": {
     "access": "public",
@@ -29,6 +29,8 @@
     "gemini",
     "image-generation",
     "image-editing",
+    "veo",
+    "video-generation",
     "claude",
     "cursor"
   ],
